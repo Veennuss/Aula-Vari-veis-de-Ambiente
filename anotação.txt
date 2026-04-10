@@ -1,0 +1,9 @@
+EXPRESS ->  para criar servidor
+
+CORS ->     Para dar acesso no html para acessar as rodas do servidor
+
+DOTENV ->   Variáveis de ambiente
+
+NODEMON ->  Para rodar o server sem precisar parar
+
+Escrever entre crases(``) é o mesmo que usar aspas("") porém, no lugar de "+" as Crases usam "${}" Chama-se de Template literal
